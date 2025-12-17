@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EcoFresh – Pure Clean, the Eco Way</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Segoe UI", Arial, sans-serif;
+    }
+
+    body {
+      background-color: #e9fbe9;
+      color: #1e3d1e;
+    }
+
+    /* ---------- HEADER ---------- */
+    header {
+      background: #ffffff;
+      padding: 15px 60px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+    }
+
+    header img {
+      height: 40px;
+    }
+
+    nav a {
+      margin-left: 30px;
+      text-decoration: none;
+      color: #2c5f2c;
+      font-weight: 500;
+    }
+
+    /* ---------- HERO ---------- */
+    .hero {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      min-height: 400px;
+      background: linear-gradient(90deg, #2f8f2f 50%, #eaf8ea 50%);
+    }
+
+    .hero-text {
+      padding: 80px 60px;
+      color: #ffffff;
+    }
+
+    .hero-text h1 {
+      font-size: 48px;
+      margin-bottom: 25px;
+      line-height: 1.2;
+    }
+
+    .hero-text button {
+      background: #b7f5b7;
+      border: none;
+      padding: 15px 30px;
+      font-size: 16px;
+      font-weight: 600;
+      border-radius: 30px;
+      cursor: pointer;
+      color: #1e3d1e;
+    }
+
+    .hero-image {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 40px;
+    }
+
+    .hero-image img {
+      max-width: 100%;
+      border-radius: 10px;
+    }
+
+    /* ---------- ABOUT SECTION ---------- */
+    .about {
+      background: #ffffff;
+      margin: 60px;
+      border-radius: 20px;
+      padding: 50px;
+      display: grid;
+      grid-template-columns: 1.2fr 1fr;
+      gap: 40px;
+      align-items: center;
+    }
+
+    .about h2 {
+      font-size: 32px;
+      margin-bottom: 20px;
+      color: #2f8f2f;
+    }
+
+    .about p {
+      line-height: 1.7;
+      color: #355f35;
+    }
+
+    .products img {
+      max-width: 100%;
+    }
+
+    /* ---------- FOOTER ---------- */
+    footer {
+      background: #1f4f1f;
+      color: #ffffff;
+      padding: 40px 60px;
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr;
+      gap: 30px;
+    }
+
+    footer h4 {
+      margin-bottom: 15px;
+    }
+
+    footer a {
+      display: block;
+      color: #c8f5c8;
+      text-decoration: none;
+      margin-bottom: 8px;
+      font-size: 14px;
+    }
+
+    .contact-btn {
+      margin-top: 15px;
+      background: #7edb7e;
+      color: #1f4f1f;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 20px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .copyright {
+      text-align: right;
+      font-size: 13px;
+      color: #c8f5c8;
+      align-self: end;
+    }
+
+    /* ---------- RESPONSIVE ---------- */
+    @media (max-width: 900px) {
+      .hero {
+        grid-template-columns: 1fr;
+        background: #2f8f2f;
+      }
+
+      .hero-image {
+        background: #eaf8ea;
+      }
+
+      .about {
+        grid-template-columns: 1fr;
+        margin: 30px;
+      }
+
+      footer {
+        grid-template-columns: 1fr;
+        text-align: center;
+      }
+
+      .copyright {
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <img src="logo.png" alt="EcoFresh Logo">
+    <nav>
+      <a href="#">HOME</a>
+      <a href="#">ABOUT</a>
+      <a href="#">PRODUCTS</a>
+      <a href="#">CONTACT</a>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Pure Clean,<br>the Eco Way</h1>
+      <button>SHOP THE COLLECTION</button>
+    </div>
+    <div class="hero-image">
+      <img src="cleaning-person.jpg" alt="Eco-friendly cleaning">
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about">
+    <div>
+      <h2>Transforming homes for a brighter future</h2>
+      <p>
+        We are a €12 billion business with household cleaning and laundry brands.
+        With our well-loved portfolio, we believe it is on us to make the future
+        brighter for billions of people worldwide—one load, one swipe, one squeeze
+        at a time.
+      </p>
+    </div>
+    <div class="products">
+      <img src="products.png" alt="EcoFresh Products">
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div>
+      <h4>Connect with us</h4>
+      <p>We’re always looking to connect with those who share an interest in our products and brands.</p>
+      <button class="contact-btn">CONTACT US</button>
+    </div>
+
+    <div>
+      <h4>Products</h4>
+      <a href="#">All Products</a>
+      <a href="#">About Us</a>
+    </div>
+
+    <div class="copyright">
+      © EcoFresh 2025
+    </div>
+  </footer>
+
+</body>
+</html>

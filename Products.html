@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Products | EcoFresh</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Arial, sans-serif;
+      background-color: #ecf9ec;
+      color: #2e4f2e;
+    }
+
+    /* HEADER */
+    header {
+      background: #ffffff;
+      padding: 15px 60px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+    }
+
+    nav a {
+      margin-left: 30px;
+      text-decoration: none;
+      color: #2f7d2f;
+      font-weight: 500;
+    }
+
+    /* HERO */
+    .products-hero {
+      background: linear-gradient(135deg, #2f8f2f, #6ecf6e);
+      color: #ffffff;
+      padding: 90px 60px;
+      text-align: center;
+    }
+
+    .products-hero h1 {
+      font-size: 46px;
+      margin-bottom: 15px;
+    }
+
+    .products-hero p {
+      max-width: 720px;
+      margin: auto;
+      font-size: 18px;
+      line-height: 1.6;
+    }
+
+    /* PRODUCT GRID */
+    .products-section {
+      padding: 70px 60px;
+    }
+
+    .products-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 35px;
+    }
+
+    .product-card {
+      background: #ffffff;
+      border-radius: 18px;
+      padding: 30px;
+      text-align: center;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.06);
+      transition: transform 0.3s ease;
+    }
+
+    .product-card:hover {
+      transform: translateY(-6px);
+    }
+
+    .product-card img {
+      max-width: 100%;
+      height: 180px;
+      object-fit: contain;
+      margin-bottom: 20px;
+    }
+
+    .product-card h3 {
+      margin-bottom: 10px;
+      color: #2f8f2f;
+    }
+
+    .product-card p {
+      font-size: 14px;
+      line-height: 1.6;
+      margin-bottom: 20px;
+      color: #466646;
+    }
+
+    .product-card button {
+      background: #2f8f2f;
+      color: #ffffff;
+      border: none;
+      padding: 10px 22px;
+      border-radius: 20px;
+      font-size: 14px;
+      cursor: pointer;
+    }
+
+    /* FEATURES */
+    .features {
+      background: #ffffff;
+      margin: 0 60px 60px;
+      padding: 50px;
+      border-radius: 20px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 30px;
+      text-align: center;
+    }
+
+    .feature h4 {
+      color: #2f8f2f;
+      margin-bottom: 10px;
+    }
+
+    .feature p {
+      font-size: 14px;
+      line-height: 1.6;
+    }
+
+    /* FOOTER */
+    footer {
+      background: #1f4f1f;
+      color: #ffffff;
+      padding: 30px 60px;
+      text-align: center;
+      font-size: 14px;
+    }
+
+    @media (max-width: 768px) {
+      header {
+        padding: 15px 30px;
+      }
+
+      .products-section {
+        padding: 50px 30px;
+      }
+
+      .features {
+        margin: 0 30px 40px;
+        padding: 40px 30px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <strong>EcoFresh</strong>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="products.html">Products</a>
+      <a href="#">Contact</a>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="products-hero">
+    <h1>Our Products</h1>
+    <p>
+      Discover our range of plant-based, non-toxic cleaning solutions designed
+      to deliver powerful results while being gentle on your home and the planet.
+    </p>
+  </section>
+
+  <!-- PRODUCTS -->
+  <section class="products-section">
+    <div class="products-grid">
+
+      <div class="product-card">
+        <img src="all-purpose-cleaner.png" alt="All Purpose Cleaner">
+        <h3>All-Purpose Cleaner</h3>
+        <p>
+          A powerful plant-based formula for countertops, tiles, and everyday surfaces.
+        </p>
+        <button>View Product</button>
+      </div>
+
+      <div class="product-card">
+        <img src="dishwashing-liquid.png" alt="Dishwashing Liquid">
+        <h3>Dishwashing Liquid</h3>
+        <p>
+          Tough on grease, gentle on hands. Leaves dishes sparkling clean.
+        </p>
+        <button>View Product</button>
+      </div>
+
+      <div class="product-card">
+        <img src="laundry-detergent.png" alt="Laundry Detergent">
+        <h3>Laundry Detergent</h3>
+        <p>
+          Effective cleaning with fresh natural scents for everyday laundry care.
+        </p>
+        <button>View Product</button>
+      </div>
+
+      <div class="product-card">
+        <img src="bathroom-cleaner.png" alt="Bathroom Cleaner">
+        <h3>Bathroom Cleaner</h3>
+        <p>
+          Removes soap scum and grime while keeping surfaces fresh and hygienic.
+        </p>
+        <button>View Product</button>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="features">
+    <div class="feature">
+      <h4>Plant-Based</h4>
+      <p>Made with carefully selected plant-derived ingredients.</p>
+    </div>
+
+    <div class="feature">
+      <h4>Non-Toxic</h4>
+      <p>Safe for children, pets, and sensitive skin.</p>
+    </div>
+
+    <div class="feature">
+      <h4>Eco Packaging</h4>
+      <p>Designed to reduce waste and environmental impact.</p>
+    </div>
+
+    <div class="feature">
+      <h4>Powerful Clean</h4>
+      <p>Proven results without harsh chemicals.</p>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    © EcoFresh 2025 • Pure Clean, the Eco Way
+  </footer>
+
+</body>
+</html>
